@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Download Source Code</title>
+    <title>Download Checker.exe</title>
     <style>
         :root {
             --bg: #0d1117;
@@ -27,24 +27,25 @@
 
         .container {
             background-color: var(--card-bg);
-            padding: 2rem;
-            border-radius: 10px;
+            padding: 2.5rem;
+            border-radius: 12px;
             border: 1px solid var(--border);
             text-align: center;
-            box-shadow: 0 8px 24px rgba(0,0,0,0.5);
-            max-width: 400px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            max-width: 420px;
             width: 90%;
         }
 
         h1 {
-            font-size: 1.5rem;
-            margin-bottom: 0.5rem;
+            font-size: 1.6rem;
+            margin-bottom: 1rem;
             color: #ffffff;
         }
 
         p {
-            font-size: 0.9rem;
+            font-size: 0.95rem;
             color: #8b949e;
+            line-height: 1.5;
             margin-bottom: 2rem;
         }
 
@@ -53,40 +54,45 @@
             align-items: center;
             background-color: var(--accent);
             color: white;
-            padding: 12px 24px;
+            padding: 14px 28px;
             text-decoration: none;
             border-radius: 6px;
             font-weight: 600;
-            transition: background 0.2s;
-            gap: 8px;
+            font-size: 1rem;
+            transition: all 0.2s ease;
+            gap: 10px;
+            border: 1px solid rgba(255,255,255,0.1);
         }
 
         .download-btn:hover {
             background-color: var(--accent-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(35, 134, 54, 0.3);
         }
 
-        .footer-text {
+        .file-info {
             margin-top: 1.5rem;
-            font-size: 0.8rem;
-            opacity: 0.6;
+            font-size: 0.75rem;
+            color: #484f58;
+            font-family: monospace;
         }
     </style>
 </head>
 <body>
 
     <div class="container">
-        <h1>Project Files</h1>
-        <p>Get the latest version of the repository directly to your computer.</p>
+        <h1>Checker Tool</h1>
+        <p>Download the latest version of Checker.exe. <br>Fast, secure, and ready to use.</p>
         
-        <a href="your-file-name.zip" download class="download-btn">
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+        <a href="https://github.com/nestorpirc-prog/Remt/releases/download/untagged-e49b030c1eebfa19dc27/Checker.exe" download class="download-btn">
+            <svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor">
                 <path d="M8 12l-4-4h2.5V3h3v5H12L8 12zM2 13h12v1H2v-1z"/>
             </svg>
-            Download ZIP
+            Download .exe
         </a>
 
-        <div class="footer-text">
-            Hosted via GitHub Pages
+        <div class="file-info">
+            v1.0.0 | Windows x64
         </div>
     </div>
 
