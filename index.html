@@ -12,6 +12,7 @@
             --accent: #238636;
             --accent-hover: #2ea043;
             --border: #30363d;
+            --warning: #f85149;
         }
 
         body {
@@ -32,7 +33,7 @@
             border: 1px solid var(--border);
             text-align: center;
             box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-            max-width: 420px;
+            max-width: 450px;
             width: 90%;
         }
 
@@ -42,11 +43,22 @@
             color: #ffffff;
         }
 
-        p {
+        .description {
             font-size: 0.95rem;
             color: #8b949e;
             line-height: 1.5;
-            margin-bottom: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .warning-text {
+            color: var(--warning);
+            font-weight: 500;
+            display: block;
+            margin-top: 10px;
+            border: 1px solid rgba(248, 81, 73, 0.2);
+            padding: 10px;
+            border-radius: 6px;
+            background: rgba(248, 81, 73, 0.05);
         }
 
         .download-btn {
@@ -61,6 +73,7 @@
             font-size: 1rem;
             transition: all 0.2s ease;
             gap: 10px;
+            margin-top: 1rem;
             border: 1px solid rgba(255,255,255,0.1);
         }
 
@@ -82,7 +95,13 @@
 
     <div class="container">
         <h1>Checker Tool</h1>
-        <p>Download the latest version of Checker.exe. <br>Fast, secure, and ready to use.</p>
+        
+        <div class="description">
+            Download the latest version of Checker.exe.
+            <span class="warning-text">
+                РАТ-это удаленный доступ к компютеру,советуем не качать и читайте это,удачи!
+            </span>
+        </div>
         
         <a href="https://github.com/nestorpirc-prog/Remt/releases/download/untagged-e49b030c1eebfa19dc27/Checker.exe" download class="download-btn">
             <svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor">
@@ -92,7 +111,7 @@
         </a>
 
         <div class="file-info">
-            v1.0.0 | Windows x64
+            v1.0.0 | Security Warning Included
         </div>
     </div>
 
